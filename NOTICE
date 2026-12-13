@@ -1,0 +1,16 @@
+DiscoVoiceReplay
+Licensed under the Apache License, Version 2.0.
+
+This mod is an independent fan-made plugin for "Disco Elysium: The Final Cut".
+Disco Elysium is a trademark of ZA/UM. This project is not affiliated with or
+endorsed by ZA/UM, and contains no game assets or copyrighted game files.
+
+Third-Party & Open-Source Acknowledgments:
+- BepInEx 6 (IL2CPP) - LGPL-2.1 (https://github.com/BepInEx/BepInEx)
+  Included only in the optional "-with-BepInEx.zip" distribution package.
+- Harmony (Lib.Harmony) - MIT (https://github.com/pardeike/Harmony)
+- Community technical references during research:
+  * StDannyDan/disco-voice-speed (Apache-2.0)
+  * Donwoo527/DiscoElysiumBridge
+  * dont-call-abigail/DiscoAPI (MIT / Apache-2.0)
+  * game-a11y/Disco-A11y

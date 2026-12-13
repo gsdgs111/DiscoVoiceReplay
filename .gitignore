@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.dll
+*.pdb
+
+# Local cache / downloads / user-specific overrides
+.cache/
+*.user
+*.local.props
+.vs/
+.vscode/
+.idea/
+
+# Logs & local workspace state
+*.log
+STATE.md
+发布文案-*.md
